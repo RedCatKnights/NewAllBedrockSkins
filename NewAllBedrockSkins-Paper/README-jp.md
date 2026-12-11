@@ -38,7 +38,7 @@ NewAllBedrockSkins/
 ├── NewAllBedrockSkins-Spigot/          # Spigot 用プロジェクト
 │   ├── pom.xml
 │   └── src/main/
-│       ├── java/com/example/allbedrockskins/
+│       ├── java/com/redcat/allbedrockskins/
 │       │   ├── AllBedrockSkinsPlugin.java
 │       │   └── BedrockSkinSyncManager.java
 │       └── resources/
@@ -47,7 +47,7 @@ NewAllBedrockSkins/
 └── NewAllBedrockSkins-Paper/           # Paper 用プロジェクト
     ├── pom.xml
     └── src/main/
-        ├── java/com/example/allbedrockskins/
+        ├── java/com/redcat/allbedrockskins/
         │   ├── AllBedrockSkinsPlugin.java
         │   └── BedrockSkinSyncManager.java
         └── resources/
