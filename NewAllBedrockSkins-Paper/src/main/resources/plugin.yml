@@ -1,0 +1,7 @@
+name: NewAllBedrockSkins
+author: RedCatKnights
+version: 1.0.0
+main: com.redcat.allbedrockskins.AllBedrockSkinsPlugin
+api-version: '1.21'
+depend: [floodgate]
+description: Syncs Geyser/Floodgate Bedrock player skins on Paper servers.
